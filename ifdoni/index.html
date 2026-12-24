@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Opsi Logo Ifdoni Global Trade | SYMP Studio</title>
+  <meta name="description" content="Dua opsi logo Ifdoni Global Trade, dari Daru di SYMP Studio.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Opsi Logo Ifdoni Global Trade | SYMP Studio">
+  <meta property="og:description" content="Dua opsi logo Ifdoni Global Trade, dari Daru di SYMP Studio.">
+  <meta property="og:image" content="/assets/ifdoni_og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="icon" href="../assets/ifdoni_1_simbol.png">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_downward,content_copy&display=block" rel="stylesheet">
+  <style>
+    /* White page, the logo's own two inks, and one shape borrowed from the logo:
+       every letter leans 18 degrees, so the dark and light panels meet on that same slant. */
+    :root {
+      --gelap: #332C2B;
+      --lime: #BBFB07;
+      --abu: #F0EEEB;
+      --teks: #332C2B;
+      --teks-2: #5E5553;
+      --garis: rgba(51, 44, 43, .2);
+      --slant: .325; /* tan(18deg) */
+
+      --r-l: 16px;
+      --r-xl: 28px;
+      --ease: cubic-bezier(.2, 0, 0, 1);
+      --ease-out: cubic-bezier(.05, .7, .1, 1);
+      --gutter: clamp(16px, 3vw, 24px);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; scrollbar-gutter: stable; }
+    body { font-family: 'Satoshi', system-ui, sans-serif; font-size: 17px; line-height: 26px; color: var(--teks); background: #FFF; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+    img, svg { display: block; max-width: 100%; height: auto; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+    :focus-visible { outline: 3px solid var(--gelap); outline-offset: 3px; }
+    .icon { font-family: 'Material Symbols Rounded'; font-weight: 400; font-size: 20px; line-height: 1; display: inline-block; white-space: nowrap; direction: ltr; font-feature-settings: 'liga'; flex: none; width: 1em; overflow: hidden; }
+
+    /* Type */
+    .display { font-size: clamp(38px, 6vw, 80px); line-height: 1.02; letter-spacing: -.03em; font-weight: 700; text-wrap: balance; }
+    .headline { font-size: clamp(30px, 3.4vw, 46px); line-height: 1.1; letter-spacing: -.02em; font-weight: 700; text-wrap: balance; }
+    .title { font-size: 19px; line-height: 24px; font-weight: 700; }
+    .body-m { font-size: 16px; line-height: 24px; }
+    .label { font-size: 15.5px; line-height: 20px; font-weight: 700; }
+    .variant { color: var(--teks-2); }
+
+    /* State layer */
+    .state { position: relative; isolation: isolate; }
+    .state::before { content: ''; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: currentColor; opacity: 0; transition: opacity .2s var(--ease); pointer-events: none; }
+    .state:hover::before { opacity: .1; }
+    .state:active::before { opacity: .16; }
+
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 10px 24px; border-radius: 999px; white-space: nowrap; background: var(--gelap); color: var(--lime); }
+    .btn .icon { font-size: 18px; margin-left: -8px; }
+
+    /* Top bar */
+    .bar { position: sticky; top: 0; z-index: 20; background: #FFF; transition: box-shadow .2s var(--ease); }
+    .bar.scrolled { box-shadow: 0 1px 0 var(--garis); }
+    .bar-in { max-width: 1200px; margin: auto; padding: 12px var(--gutter); display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px; }
+    .brand { justify-self: start; }
+    .brand b { display: block; font-size: 18px; line-height: 20px; }
+    .brand small { display: block; font-size: 13px; line-height: 16px; color: var(--teks-2); }
+    .nav { display: flex; gap: 4px; }
+    .nav a { padding: 8px 16px; border-radius: 999px; color: var(--teks-2); transition: background .2s var(--ease), color .2s var(--ease); }
+    .nav a.on { background: var(--lime); color: var(--gelap); }
+    .bar .btn { justify-self: end; }
+
+    main { max-width: 1200px; margin: auto; padding: clamp(32px, 5vw, 64px) var(--gutter) 0; display: grid; grid-template-columns: minmax(0, 1fr); row-gap: clamp(80px, 10vw, 128px); }
+    .sec-head { margin-bottom: 28px; max-width: 720px; }
+    .sec-head p { margin-top: 8px; }
+
+    .hero p { margin-top: 16px; max-width: 640px; font-size: clamp(17px, 1.5vw, 19px); line-height: 1.5; }
+    .shot { overflow: hidden; border-radius: var(--r-xl); background: var(--abu); }
+    .shot img { width: 100%; height: 100%; object-fit: cover; }
+    .hero .shot { margin-top: clamp(28px, 4vw, 48px); }
+
+    /* One option */
+    .opt { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 16px; }
+    .duo { --h: clamp(340px, 38vw, 460px); --s: calc(var(--h) * var(--slant)); grid-column: 1 / -1; position: relative; height: var(--h); display: grid; grid-template-columns: 60fr 40fr; border-radius: var(--r-xl); overflow: hidden; background: var(--abu); }
+    .duo::before { content: ''; position: absolute; inset: 0; width: calc(60% + var(--s) / 2); background: var(--gelap); clip-path: polygon(0 0, 100% 0, calc(100% - var(--s)) 100%, 0 100%); }
+    .duo > div { position: relative; display: grid; place-items: center; min-width: 0; }
+    .duo > div:first-child { padding-right: calc(var(--s) * .3); }
+    .duo > div:last-child { padding-left: calc(var(--s) * .35); }
+    .duo img { width: var(--w); }
+    .opt-text { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 16px; padding-block: 12px clamp(20px, 3vw, 36px); }
+    .opt-text .btn { margin-top: 20px; }
+
+    .m-big { grid-column: span 8; grid-row: span 2; }
+    .m-small { grid-column: span 4; aspect-ratio: 3 / 2; }
+
+    .baca { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 16px; align-items: center; margin-top: clamp(20px, 3vw, 36px); }
+    .diagram { background: var(--lime); border-radius: var(--r-xl); padding: clamp(28px, 4vw, 52px); aspect-ratio: 4 / 3; display: grid; place-items: center; }
+    .diagram svg { width: 100%; overflow: visible; }
+    .poin { list-style: none; padding-left: clamp(0px, 3vw, 40px); }
+    .poin li { padding-block: 18px; }
+    .poin li + li { border-top: 1px solid var(--garis); }
+    .poin b { display: block; font-size: 19px; line-height: 24px; margin-bottom: 4px; }
+
+    /* Backgrounds */
+    .latar { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+    .latar figure { display: grid; row-gap: 10px; }
+    .petak { display: grid; grid-template-rows: 2fr 3fr; place-items: center; gap: 12px; aspect-ratio: 4 / 5; padding: 14% 12%; border-radius: var(--r-xl); }
+    .petak img { min-height: 0; max-height: 100%; object-fit: contain; }
+    .petak img:last-child { width: 76%; }
+
+    /* Small sizes: real pixels, not a drawing of them */
+    .kecil { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-bottom: 40px; }
+    .kecil > div { background: var(--gelap); color: #FFF; border-radius: var(--r-xl); padding: 24px 28px; }
+    .ukuran { display: flex; align-items: flex-end; gap: clamp(16px, 3.4vw, 44px); margin-top: 28px; min-height: 130px; }
+    .ukuran span { display: grid; row-gap: 12px; font-size: 14px; line-height: 18px; color: #D5CFCB; white-space: nowrap; }
+    .ukuran img { max-width: none; }
+
+    /* Comparison */
+    table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+    th, td { text-align: left; vertical-align: top; padding: 14px 16px 14px 0; font-weight: 400; font-size: 16px; line-height: 23px; }
+    thead th { font-weight: 700; font-size: 18px; }
+    tbody th { color: var(--teks-2); }
+    tbody tr { border-top: 1px solid var(--garis); }
+    col:first-child { width: 24%; }
+
+    /* Colours */
+    .swatches { display: grid; grid-template-columns: 6fr 4fr 2.4fr; gap: 16px; }
+    .swatch { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; min-height: 200px; padding: 20px 24px; text-align: left; border-radius: var(--r-xl); }
+    .swatch b { display: block; font-size: 22px; line-height: 28px; }
+    .hex { font-variant-numeric: tabular-nums; }
+
+    /* Decision */
+    .vote-wrap { padding-bottom: clamp(48px, 6vw, 72px); }
+    .votes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .vote { display: flex; flex-direction: column; gap: 20px; }
+    .vote-logo { display: grid; place-items: center; aspect-ratio: 16 / 9; background: var(--gelap); border-radius: var(--r-xl); }
+    .vote-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+
+    footer { max-width: 1200px; margin: auto; padding: 0 var(--gutter) 40px; color: var(--teks-2); }
+
+    /* Snackbar */
+    .snack { position: fixed; left: 50%; bottom: 24px; z-index: 30; transform: translate(-50%, 16px); min-height: 48px; display: flex; align-items: center; padding: 14px 16px; border-radius: 4px; background: var(--gelap); color: #FFF; opacity: 0; pointer-events: none; transition: opacity .15s var(--ease), transform .3s var(--ease-out); white-space: nowrap; }
+    .snack.show { opacity: 1; transform: translate(-50%, 0); }
+
+    /* Entrance */
+    .js .rise { opacity: 0; transform: translateY(16px); transition: opacity .5s var(--ease-out), transform .5s var(--ease-out); transition-delay: calc(var(--i, 0) * 50ms); }
+    .js .rise.in { opacity: 1; transform: none; }
+
+    @media (max-width: 1000px) {
+      .bar-in { grid-template-columns: 1fr auto; }
+      .nav { display: none; }
+      .latar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .petak { aspect-ratio: 1; }
+      .kecil > div { padding: 22px 18px; }
+      .ukuran { gap: 14px; }
+    }
+    @media (max-width: 760px) {
+      html { scroll-padding-top: 64px; }
+      body { font-size: 15.5px; line-height: 23px; }
+      .bar-in { padding-block: 8px; }
+      .bar .btn { min-height: 40px; padding: 8px 16px; font-size: 14.5px; }
+      main { padding-top: 20px; row-gap: 56px; }
+      .display { font-size: clamp(31px, 9vw, 44px); line-height: 1.06; }
+      .headline { font-size: clamp(25px, 6.8vw, 32px); }
+      .hero p { margin-top: 10px; font-size: 15.5px; line-height: 23px; }
+      .hero .shot { margin-top: 20px; }
+      .sec-head { margin-bottom: 16px; }
+      .shot, .duo, .diagram, .petak, .kecil > div, .swatch, .vote-logo { border-radius: var(--r-l); }
+
+      .opt { gap: 8px; }
+      /* The two halves stack; the seam keeps a shallow version of the slant. */
+      .duo { height: auto; grid-template-columns: minmax(0, 1fr); grid-template-rows: 58vw 46vw; }
+      .duo::before { width: 100%; height: calc(58vw + 5vw); clip-path: polygon(0 0, 100% 0, 100% calc(100% - 10vw), 0 100%); }
+      .duo > div:first-child { padding: 0 0 2vw; }
+      .duo > div:last-child { padding: 3vw 0 0; }
+      .duo img { width: var(--wm); }
+      .opt-text { grid-template-columns: minmax(0, 1fr); gap: 8px; padding-block: 10px 16px; }
+      .opt-text .btn { display: flex; margin-top: 16px; }
+      .m-big { grid-column: 1 / -1; grid-row: auto; }
+      .m-small { grid-column: span 6; }
+      .baca { grid-template-columns: minmax(0, 1fr); gap: 8px; margin-top: 12px; }
+      .poin { padding: 0; }
+      .poin li { padding-block: 14px; }
+      .poin b { font-size: 17px; line-height: 22px; }
+
+      .latar { gap: 16px 8px; }
+      .kecil { grid-template-columns: minmax(0, 1fr); gap: 8px; margin-bottom: 24px; }
+      .kecil > div { padding: 18px 14px; }
+      .ukuran { margin-top: 20px; min-height: 0; gap: 9px; }
+
+      /* Each row's label takes the full width above its two values. */
+      .compare, .compare tbody, .compare thead { display: block; }
+      .compare colgroup, .compare thead td { display: none; }
+      .compare { border: 1px solid var(--garis); border-radius: 8px; overflow: hidden; }
+      .compare tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .compare thead th { padding: 10px; font-size: 15px; line-height: 19px; }
+      .compare tbody tr { border: 0; }
+      .compare tbody th { grid-column: 1 / -1; padding: 6px 10px; font-size: 13px; line-height: 18px; font-weight: 700; background: var(--abu); color: var(--teks); }
+      .compare td { padding: 9px 10px; font-size: 14.5px; line-height: 20px; }
+      .compare thead th + th, .compare td + td { border-left: 1px solid var(--garis); }
+
+      .swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+      .swatches > :first-child { grid-column: 1 / -1; }
+      .swatch { min-height: 104px; padding: 14px 16px; }
+      .swatch b { font-size: 17px; line-height: 22px; }
+
+      .vote-wrap { padding-bottom: 32px; }
+      .votes { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+      .vote { gap: 12px; }
+      footer { padding-bottom: 24px; font-size: 14px; }
+    }
+    @media (max-width: 600px) { .bar .brand small { display: none; } }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .js .rise { opacity: 1; transform: none; transition: none; }
+      *, ::before, ::after { transition-duration: .01ms !important; }
+    }
+  </style>
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <header class="bar" id="bar">
+    <div class="bar-in">
+      <a class="brand" href="../" title="Kembali ke galeri SYMP Studio">
+        <b>Ifdoni Global Trade</b><small>Dari Daru, SYMP Studio</small>
+      </a>
+      <nav class="nav label" aria-label="Bagian halaman">
+        <a href="#panah" class="on">Panah Dagang</a>
+        <a href="#aksara">Dua Aksara</a>
+        <a href="#bedanya">Bedanya</a>
+        <a href="#warna">Warnanya</a>
+      </nav>
+      <a href="#pilih" class="btn state label"><span class="icon" aria-hidden="true">arrow_downward</span>Pilih Logo</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1 class="display">Dua opsi logo buat Ifdoni Global Trade.</h1>
+      <p class="variant">Dua-duanya saya bikin condong ke depan, karena dagang itu soal barang yang terus bergerak. Bedanya ada di cara nyampeinnya.</p>
+      <div class="shot"><img src="../assets/ifdoni_mockup_hero.webp" alt="Dua kontainer gelap berdampingan, satu memakai logo Panah Dagang dan satu memakai logo Dua Aksara" width="2000" height="667" fetchpriority="high"></div>
+    </section>
+
+    <article class="opt" id="panah" aria-labelledby="h-panah">
+      <div class="duo rise">
+        <div><img src="../assets/ifdoni_1_gelap.png" alt="Logo Panah Dagang di latar gelap" width="2032" height="492" style="--w: 74%; --wm: 74%;"></div>
+        <div><img src="../assets/ifdoni_1_terang.png" alt="Logo Panah Dagang di latar terang" width="2032" height="492" style="--w: 70%; --wm: 60%;"></div>
+      </div>
+      <div class="opt-text rise">
+        <h2 id="h-panah" class="headline">Panah Dagang</h2>
+        <div>
+          <p class="variant">Yang ini paling gampang dikenali. Ada simbol yang bisa dipakai sendiri, lalu nama Ifdoni ditulis tegak dan tebal di sebelahnya, jadi langsung kebaca dari jauh.</p>
+          <a class="btn state label" target="_blank" rel="noopener" href="https://wa.me/6281311506025?text=Halo,%20saya%20pilih%20logo%20Panah%20Dagang%20buat%20Ifdoni%20ya.">Saya pilih ini</a>
+        </div>
+      </div>
+      <div class="shot m-big rise"><img src="../assets/ifdoni_mockup_1_kontainer.webp" alt="Logo Panah Dagang di kontainer gelap dan kontainer lime" width="1500" height="1000" loading="lazy"></div>
+      <div class="shot m-small rise" style="--i: 1;"><img src="../assets/ifdoni_mockup_1_kardus.webp" alt="Logo Panah Dagang di kardus dengan lakban lime" width="1200" height="800" loading="lazy"></div>
+      <div class="shot m-small rise" style="--i: 2;"><img src="../assets/ifdoni_mockup_1_kartu.webp" alt="Logo Panah Dagang di kartu nama gelap, putih, dan lime" width="1200" height="800" loading="lazy"></div>
+      <div class="baca rise">
+        <div class="diagram">
+          <svg viewBox="0 0 723 481" role="img" aria-label="Simbol Panah Dagang, ruang kosong berbentuk panah ditebalkan">
+            <image href="../assets/ifdoni_1_simbol_mono.png" width="723" height="481" opacity=".2"/>
+            <path d="M116 128H526L530 95L631 175L515 244L517 202H338L250 176H99Z" fill="#332C2B"/>
+          </svg>
+        </div>
+        <ul class="poin">
+          <li><b>Panah di ruang kosong</b><span class="variant">Panahnya nggak digambar, tapi kebentuk dari sela simbolnya. Begitu kelihatan sekali, susah buat nggak lihat lagi.</span></li>
+          <li><b>Huruf i yang melangkah</b><span class="variant">Huruf depan Ifdoni, miring sekitar 18 derajat ke kanan, searah sama panahnya.</span></li>
+          <li><b>Simbolnya bisa jalan sendiri</b><span class="variant">Buat foto profil, ikon, atau stempel, cukup simbolnya aja tanpa tulisan.</span></li>
+        </ul>
+      </div>
+    </article>
+
+    <article class="opt" id="aksara" aria-labelledby="h-aksara">
+      <div class="duo rise">
+        <div><img src="../assets/ifdoni_2_gelap.png" alt="Logo Dua Aksara di latar gelap" width="2195" height="1328" loading="lazy" style="--w: 58%; --wm: 56%;"></div>
+        <div><img src="../assets/ifdoni_2_terang.png" alt="Logo Dua Aksara di latar terang" width="2195" height="1328" loading="lazy" style="--w: 56%; --wm: 44%;"></div>
+      </div>
+      <div class="opt-text rise">
+        <h2 id="h-aksara" class="headline">Dua Aksara</h2>
+        <div>
+          <p class="variant">Yang ini paling punya karakter. Nama Ifdoni ditulis dua kali, Arab di atas dan Latin di bawah, dengan potongan huruf yang sekeluarga. Pas kalau mitranya banyak yang berbahasa Arab.</p>
+          <a class="btn state label" target="_blank" rel="noopener" href="https://wa.me/6281311506025?text=Halo,%20saya%20pilih%20logo%20Dua%20Aksara%20buat%20Ifdoni%20ya.">Saya pilih ini</a>
+        </div>
+      </div>
+      <div class="shot m-big rise"><img src="../assets/ifdoni_mockup_2_kontainer.webp" alt="Logo Dua Aksara di kontainer gelap dan kontainer lime" width="1500" height="1000" loading="lazy"></div>
+      <div class="shot m-small rise" style="--i: 1;"><img src="../assets/ifdoni_mockup_2_kardus.webp" alt="Logo Dua Aksara di kardus dengan lakban lime" width="1200" height="800" loading="lazy"></div>
+      <div class="shot m-small rise" style="--i: 2;"><img src="../assets/ifdoni_mockup_2_kartu.webp" alt="Logo Dua Aksara di kartu nama gelap, putih, dan lime" width="1200" height="800" loading="lazy"></div>
+      <div class="baca rise">
+        <div class="diagram">
+          <svg viewBox="0 0 2195 1084" role="img" aria-label="Tulisan Arab dan Latin Ifdoni, garis menunjukkan kemiringan huruf yang sama">
+            <defs><clipPath id="tanpa-tagline"><rect width="2195" height="1084"/></clipPath></defs>
+            <image href="../assets/ifdoni_2_mono.png" width="2195" height="1328" opacity=".2" clip-path="url(#tanpa-tagline)"/>
+            <path d="M2214-60L2054 450M2015 78L1894 457M1315 130L1144 633M962 156L838 529M439 187L341 515M1973 588L1806 1115M1528 623L1371 1120M1101 576L925 1125M279 697L134 1142" stroke="#332C2B" stroke-width="13" fill="none"/>
+          </svg>
+        </div>
+        <ul class="poin">
+          <li><b>Satu kemiringan</b><span class="variant">Huruf Arab dan Latinnya condong ke arah yang sama, sekitar 18 derajat, jadi kebaca sebagai satu nama.</span></li>
+          <li><b>Kufi yang bersudut</b><span class="variant">Huruf Arabnya dibuat kotak dan tegas, biar sebanding sama yang Latin.</span></li>
+          <li><b>Barisnya menanjak</b><span class="variant">Tulisannya naik ke kanan, sementara Global Trade di bawahnya tetap rata sebagai pijakan.</span></li>
+        </ul>
+      </div>
+    </article>
+
+    <section id="latar" aria-labelledby="h-latar">
+      <div class="sec-head rise">
+        <h2 id="h-latar" class="headline">Di latar yang beda-beda</h2>
+        <p class="variant">Paling keluar di latar gelap. Di latar putih, limenya jadi lebih tipis, jadi buat cetakan kecil lebih aman pakai versi satu warna.</p>
+      </div>
+      <div class="latar">
+        <figure class="rise"><div class="petak" style="background: var(--gelap);"><img src="../assets/ifdoni_1_gelap.png" alt="Panah Dagang, latar gelap" width="2032" height="492" loading="lazy"><img src="../assets/ifdoni_2_gelap.png" alt="Dua Aksara, latar gelap" width="2195" height="1328" loading="lazy"></div><figcaption class="body-m variant">Latar gelap</figcaption></figure>
+        <figure class="rise" style="--i: 1;"><div class="petak" style="box-shadow: inset 0 0 0 1px var(--garis);"><img src="../assets/ifdoni_1_terang.png" alt="Panah Dagang, latar putih" width="2032" height="492" loading="lazy"><img src="../assets/ifdoni_2_terang.png" alt="Dua Aksara, latar putih" width="2195" height="1328" loading="lazy"></div><figcaption class="body-m variant">Latar putih</figcaption></figure>
+        <figure class="rise" style="--i: 2;"><div class="petak" style="background: var(--lime);"><img src="../assets/ifdoni_1_mono.png" alt="Panah Dagang satu warna gelap, latar lime" width="2032" height="492" loading="lazy"><img src="../assets/ifdoni_2_mono.png" alt="Dua Aksara satu warna gelap, latar lime" width="2195" height="1328" loading="lazy"></div><figcaption class="body-m variant">Latar lime, satu warna gelap</figcaption></figure>
+        <figure class="rise" style="--i: 3;"><div class="petak" style="background: #6F6764;"><img src="../assets/ifdoni_1_putih.png" alt="Panah Dagang satu warna putih, latar abu" width="2032" height="492" loading="lazy"><img src="../assets/ifdoni_2_putih.png" alt="Dua Aksara satu warna putih, latar abu" width="2195" height="1328" loading="lazy"></div><figcaption class="body-m variant">Latar abu, satu warna putih</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="bedanya" aria-labelledby="h-beda">
+      <div class="sec-head rise">
+        <h2 id="h-beda" class="headline">Biar gampang milihnya</h2>
+        <p class="variant">Ini ukuran aslinya di layar. Di 32 px, Panah Dagang cukup pakai simbolnya, sedangkan Dua Aksara tetap utuh.</p>
+      </div>
+      <div class="kecil">
+        <div class="rise"><h3 class="title">Panah Dagang</h3>
+          <div class="ukuran"><span><img src="../assets/ifdoni_1_gelap.png" alt="" width="160" height="39" loading="lazy">160 px</span><span><img src="../assets/ifdoni_1_gelap.png" alt="" width="80" height="19" loading="lazy">80 px</span><span><img src="../assets/ifdoni_1_simbol.png" alt="" width="32" height="21" loading="lazy">32 px</span></div></div>
+        <div class="rise" style="--i: 1;"><h3 class="title">Dua Aksara</h3>
+          <div class="ukuran"><span><img src="../assets/ifdoni_2_gelap.png" alt="" width="160" height="97" loading="lazy">160 px</span><span><img src="../assets/ifdoni_2_gelap.png" alt="" width="80" height="48" loading="lazy">80 px</span><span><img src="../assets/ifdoni_2_gelap.png" alt="" width="32" height="19" loading="lazy">32 px</span></div></div>
+      </div>
+      <table class="compare rise">
+        <colgroup><col><col><col></colgroup>
+        <thead><tr><td></td><th scope="col">Panah Dagang</th><th scope="col">Dua Aksara</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Kesan</th><td>Modern dan lugas</td><td>Berani dan berkarakter</td></tr>
+          <tr><th scope="row">Yang paling kelihatan</th><td>Simbol panahnya</td><td>Tulisan Arab dan Latin</td></tr>
+          <tr><th scope="row">Bentuk</th><td>Mendatar</td><td>Agak kotak</td></tr>
+          <tr><th scope="row">Kalau dibuat kecil</th><td>Tinggal pakai simbolnya</td><td>Global Trade mulai hilang</td></tr>
+          <tr><th scope="row">Di latar putih</th><td>Namanya tetap gelap dan jelas</td><td>Tulisan Latinnya lime, jadi lebih tipis</td></tr>
+          <tr><th scope="row">Paling cocok buat</th><td>Website, kop surat, foto profil</td><td>Kontainer, kemasan, spanduk</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="warna" aria-labelledby="h-warna">
+      <div class="sec-head rise">
+        <h2 id="h-warna" class="headline">Warnanya</h2>
+        <p class="variant">Lime buat yang harus kelihatan duluan, gelap buat latar dan tulisan, putih buat tulisan di latar gelap. Kalau butuh kodenya, tinggal ketuk warnanya.</p>
+      </div>
+      <div class="swatches">
+        <button type="button" class="swatch state rise" style="background: var(--lime);" data-hex="#BBFB07"><span><b>Lime Ifdoni</b><span class="hex">#BBFB07</span></span><span class="icon" aria-hidden="true">content_copy</span></button>
+        <button type="button" class="swatch state rise" style="--i: 1; background: var(--gelap); color: #FFF;" data-hex="#332C2B"><span><b>Arang</b><span class="hex">#332C2B</span></span><span class="icon" aria-hidden="true">content_copy</span></button>
+        <button type="button" class="swatch state rise" style="--i: 2; box-shadow: inset 0 0 0 1px var(--garis);" data-hex="#FFFFFF"><span><b>Putih</b><span class="hex">#FFFFFF</span></span><span class="icon" aria-hidden="true">content_copy</span></button>
+      </div>
+    </section>
+
+    <section id="pilih" class="vote-wrap" aria-labelledby="h-pilih">
+      <div class="sec-head rise">
+        <h2 id="h-pilih" class="headline">Jadi yang mana?</h2>
+        <p class="variant">Pilih satu, pesannya langsung masuk ke WhatsApp saya. Kalau ada yang mau diubah, tulis sekalian di situ.</p>
+      </div>
+      <div class="votes">
+        <div class="vote rise"><div class="vote-logo"><img src="../assets/ifdoni_1_gelap.png" alt="" width="2032" height="492" loading="lazy" style="width: 66%;"></div><div class="vote-row"><b class="title">Panah Dagang</b><a class="btn state label" target="_blank" rel="noopener" aria-label="Saya pilih Panah Dagang" href="https://wa.me/6281311506025?text=Halo,%20saya%20pilih%20logo%20Panah%20Dagang%20buat%20Ifdoni%20ya.">Saya pilih ini</a></div></div>
+        <div class="vote rise" style="--i: 1;"><div class="vote-logo"><img src="../assets/ifdoni_2_gelap.png" alt="" width="2195" height="1328" loading="lazy" style="width: 48%;"></div><div class="vote-row"><b class="title">Dua Aksara</b><a class="btn state label" target="_blank" rel="noopener" aria-label="Saya pilih Dua Aksara" href="https://wa.me/6281311506025?text=Halo,%20saya%20pilih%20logo%20Dua%20Aksara%20buat%20Ifdoni%20ya.">Saya pilih ini</a></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="body-m">Daru Fahmaa Muliawan, SYMP Studio, 2026.</footer>
+
+  <div class="snack body-m" id="snack" role="status" aria-live="polite"></div>
+
+  <script>
+    const $ = (id) => document.getElementById(id);
+
+    // Copy colour
+    const snack = $('snack');
+    let snackTimer;
+    function say(text) {
+      snack.textContent = text; snack.classList.add('show');
+      clearTimeout(snackTimer); snackTimer = setTimeout(() => snack.classList.remove('show'), 2500);
+    }
+    document.querySelectorAll('[data-hex]').forEach((b) => b.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(b.dataset.hex); say(`${b.dataset.hex} disalin`); }
+      catch (e) { say(`Kode warna: ${b.dataset.hex}`); }
+    }));
+
+    // Bar edge on scroll, active section in the nav, entrance
+    const bar = $('bar');
+    addEventListener('scroll', () => bar.classList.toggle('scrolled', scrollY > 8), { passive: true });
+    const links = [...document.querySelectorAll('.nav a')];
+    if ('IntersectionObserver' in window) {
+      const spy = new IntersectionObserver((es) => es.forEach((e) => {
+        if (e.isIntersecting) links.forEach((a) => a.classList.toggle('on', a.getAttribute('href') === `#${e.target.id}`));
+      }), { rootMargin: '-35% 0px -60% 0px' });
+      links.forEach((a) => { const s = document.querySelector(a.getAttribute('href')); if (s) spy.observe(s); });
+      const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -6% 0px' });
+      document.querySelectorAll('.rise').forEach((el) => io.observe(el));
+    } else {
+      document.querySelectorAll('.rise').forEach((el) => el.classList.add('in'));
+    }
+  </script>
+</body>
+</html>
