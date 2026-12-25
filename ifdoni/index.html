@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Opsi Logo Ifdoni Global Trade | SYMP Studio</title>
-  <meta name="description" content="Dua opsi logo Ifdoni Global Trade, dari Daru di SYMP Studio.">
+  <title>Logo Ifdoni Global Trade | SYMP Studio</title>
+  <meta name="description" content="Logo Panah Dagang buat Ifdoni Global Trade: makna, aturan pakai, warna, dan file logonya.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Opsi Logo Ifdoni Global Trade | SYMP Studio">
-  <meta property="og:description" content="Dua opsi logo Ifdoni Global Trade, dari Daru di SYMP Studio.">
-  <meta property="og:image" content="/assets/ifdoni_og.jpg">
+  <meta property="og:title" content="Logo Ifdoni Global Trade | SYMP Studio">
+  <meta property="og:description" content="Logo Panah Dagang buat Ifdoni Global Trade: makna, aturan pakai, warna, dan file logonya.">
+  <meta property="og:image" content="https://sympreview.vercel.app/assets/ifdoni_panah_og.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#FFFFFF">
   <link rel="icon" href="../assets/ifdoni_1_simbol.png">
@@ -16,7 +16,8 @@
   <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=arrow_downward,content_copy&display=block" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=close,content_copy,download&display=block" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;800&display=swap" rel="stylesheet">
   <style>
     /* White page, the logo's own two inks, and one shape borrowed from the logo:
        every letter leans 18 degrees, so the dark and light panels meet on that same slant. */
@@ -70,7 +71,7 @@
     .brand b { display: block; font-size: 18px; line-height: 20px; }
     .brand small { display: block; font-size: 13px; line-height: 16px; color: var(--teks-2); }
     .nav { display: flex; gap: 4px; }
-    .nav a { padding: 8px 16px; border-radius: 999px; color: var(--teks-2); transition: background .2s var(--ease), color .2s var(--ease); }
+    .nav a { padding: 8px 14px; border-radius: 999px; color: var(--teks-2); transition: background .2s var(--ease), color .2s var(--ease); }
     .nav a.on { background: var(--lime); color: var(--gelap); }
     .bar .btn { justify-self: end; }
 
@@ -107,38 +108,113 @@
 
     /* Backgrounds */
     .latar { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
-    .latar figure { display: grid; row-gap: 10px; }
-    .petak { display: grid; grid-template-rows: 2fr 3fr; place-items: center; gap: 12px; aspect-ratio: 4 / 5; padding: 14% 12%; border-radius: var(--r-xl); }
-    .petak img { min-height: 0; max-height: 100%; object-fit: contain; }
-    .petak img:last-child { width: 76%; }
+    .latar figure, .jangan figure { display: grid; row-gap: 10px; align-content: start; }
+    .petak { display: grid; place-items: center; aspect-ratio: 4 / 3; padding: 12%; border-radius: var(--r-xl); overflow: hidden; }
+    .petak.putih { box-shadow: inset 0 0 0 1px var(--garis); }
+    figcaption b { display: block; }
 
-    /* Small sizes: real pixels, not a drawing of them */
-    .kecil { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-bottom: 40px; }
-    .kecil > div { background: var(--gelap); color: #FFF; border-radius: var(--r-xl); padding: 24px 28px; }
-    .ukuran { display: flex; align-items: flex-end; gap: clamp(16px, 3.4vw, 44px); margin-top: 28px; min-height: 130px; }
-    .ukuran span { display: grid; row-gap: 12px; font-size: 14px; line-height: 18px; color: #D5CFCB; white-space: nowrap; }
+    /* Layout variations */
+    .susun { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 28px 16px; }
+    .susun figure { display: grid; row-gap: 12px; align-content: start; grid-column: span 4; }
+    .susun .lebar { grid-column: span 8; }
+    .susun .penuh { grid-column: 1 / -1; }
+    .bidang { display: grid; place-items: center; height: clamp(280px, 30vw, 380px); border-radius: var(--r-xl); overflow: hidden; }
+    .bidang.putih { box-shadow: inset 0 0 0 1px var(--garis); }
+
+    /* Construction drawings: squared paper, dashed guides, letters explained in the key below */
+    .kons { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 32px 16px; }
+    .kons figure { display: grid; row-gap: 16px; grid-template-rows: auto 1fr; }
+    .kons .penuh { grid-column: 1 / -1; }
+    .kertas { --g: var(--teks); border-radius: var(--r-xl); overflow: hidden; box-shadow: inset 0 0 0 1px var(--garis); }
+    .kertas.gelap { --g: #FFF; background: var(--gelap); box-shadow: none; }
+    .kertas svg { width: 100%; height: 100%; }
+    .g-kotak { stroke: var(--g); stroke-opacity: .15; fill: none; }
+    .g-putus { stroke: var(--g); stroke-opacity: .62; fill: none; stroke-dasharray: 7 5; vector-effect: non-scaling-stroke; stroke-width: 1.25px; }
+    .g-balik .g-putus { stroke: #FFF; stroke-opacity: .85; }
+    .gelap .g-balik .g-putus { stroke: var(--teks); }
+    .g-ukur { stroke: var(--g); fill: none; vector-effect: non-scaling-stroke; stroke-width: 1.5px; }
+    .g-isi { fill: var(--lime); fill-opacity: .3; }
+    .kertas text { fill: var(--g); font-family: 'Satoshi', sans-serif; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .kunci { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 8px 24px; align-content: start; font-size: 15.5px; line-height: 22px; }
+    .kunci li { display: grid; grid-template-columns: 34px minmax(0, 1fr); }
+    .kunci b { font-weight: 700; }
+
+    /* Rules: clear space and smallest sizes */
+    .aturan { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 16px; }
+    .kotak { background: var(--abu); border-radius: var(--r-xl); padding: clamp(20px, 2.4vw, 32px); display: flex; flex-direction: column; }
+    .kotak p { margin-top: 6px; }
+    .kotak svg { width: 100%; margin-block: auto; padding-top: 28px; }
+    .kecil { background: var(--gelap); color: #FFF; }
+    .kecil .variant { color: #D5CFCB; }
+    .ukuran { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 32px 40px; margin-top: auto; padding-top: 40px; }
+    .ukuran div { display: grid; row-gap: 14px; }
     .ukuran img { max-width: none; }
+    .ukuran span { font-size: 15px; line-height: 21px; color: #D5CFCB; }
+    .ukuran b { display: block; color: #FFF; }
 
-    /* Comparison */
-    table { width: 100%; border-collapse: collapse; table-layout: fixed; }
-    th, td { text-align: left; vertical-align: top; padding: 14px 16px 14px 0; font-weight: 400; font-size: 16px; line-height: 23px; }
-    thead th { font-weight: 700; font-size: 18px; }
-    tbody th { color: var(--teks-2); }
-    tbody tr { border-top: 1px solid var(--garis); }
-    col:first-child { width: 24%; }
+    /* Misuse: real logo files, bent on purpose */
+    .jangan { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 16px; }
+    .jangan .petak { aspect-ratio: 16 / 9; background: var(--abu); padding: 0 16%; }
+    .jangan figcaption { display: flex; gap: 8px; }
+    .jangan .icon { color: #B3261E; line-height: 24px; }
+
+    /* Type */
+    .huruf { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
+    .huruf .kotak { min-height: 300px; }
+    .huruf .kotak img { margin-block: auto; padding-block: 32px; }
+    .kons .penuh .kunci { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+    .huruf .mont { min-height: 0; }
+    .mont { grid-column: 1 / -1; background: var(--lime); font-family: 'Montserrat', sans-serif; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 24px clamp(16px, 4vw, 56px); align-items: end; }
+    .mont .aa { font-size: clamp(96px, 15vw, 190px); line-height: .9; font-weight: 800; letter-spacing: -.04em; }
+    .mont .abjad { font-size: clamp(17px, 2vw, 25px); line-height: 1.45; font-weight: 700; overflow-wrap: anywhere; }
+    .mont .abjad + .abjad { font-weight: 400; }
+    .mont .title { font-size: 21px; line-height: 28px; font-weight: 800; }
 
     /* Colours */
     .swatches { display: grid; grid-template-columns: 6fr 4fr 2.4fr; gap: 16px; }
     .swatch { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; min-height: 200px; padding: 20px 24px; text-align: left; border-radius: var(--r-xl); }
     .swatch b { display: block; font-size: 22px; line-height: 28px; }
     .hex { font-variant-numeric: tabular-nums; }
+    .kode { margin-top: 24px; width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+    .kode th, .kode td { text-align: left; padding: 12px 16px 12px 0; font-weight: 400; font-size: 16px; line-height: 23px; }
+    .kode thead th { color: var(--teks-2); font-size: 15px; }
+    .kode tbody th { font-weight: 700; }
+    .kode tbody tr { border-top: 1px solid var(--garis); }
+    .porsi { display: grid; grid-template-columns: 60fr 30fr 10fr; height: 88px; border-radius: var(--r-l); overflow: hidden; box-shadow: inset 0 0 0 1px var(--garis); }
+    .porsi span { padding: 14px 18px; font-weight: 700; font-size: 16px; line-height: 20px; }
+    .sub { margin: 40px 0 14px; }
+    .pasang { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+    .pasang div { border-radius: var(--r-l); padding: 18px 20px; min-height: 148px; display: flex; flex-direction: column; justify-content: space-between; font-size: 15px; line-height: 20px; }
+    .pasang b { font-size: 34px; line-height: 38px; letter-spacing: -.02em; }
+    .cetak { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 16px clamp(16px, 3vw, 40px); align-items: center; margin-top: 40px; }
+    .banding { display: grid; grid-template-columns: 1fr 1fr; border-radius: var(--r-xl); overflow: hidden; }
+    .banding span { padding: 72px 20px 16px; font-size: 15px; line-height: 20px; font-weight: 700; }
 
-    /* Decision */
-    .vote-wrap { padding-bottom: clamp(48px, 6vw, 72px); }
-    .votes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-    .vote { display: flex; flex-direction: column; gap: 20px; }
-    .vote-logo { display: grid; place-items: center; aspect-ratio: 16 / 9; background: var(--gelap); border-radius: var(--r-xl); }
-    .vote-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    /* Downloads: each file sits on the background it was made for */
+    .dls { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px 16px; }
+    .dl { display: flex; flex-direction: column; gap: 14px; }
+    .dl.lebar { grid-column: span 2; }
+    .dl-logo { display: grid; grid-template-rows: minmax(0, 1fr); place-items: center; height: clamp(180px, 20vw, 240px); border-radius: var(--r-xl); background: var(--gelap); overflow: hidden; }
+    .dl-logo.putih { background: #FFF; box-shadow: inset 0 0 0 1px var(--garis); }
+    .dl-logo.lime { background: var(--lime); }
+    .dl-logo.abu { background: #6F6764; }
+    .dl-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+    .dl-row b { display: block; }
+    .dl-row span.variant { display: block; font-size: 14.5px; line-height: 20px; }
+    .unduh { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 999px; background: var(--lime); }
+    .sec-head .btn { margin-top: 20px; }
+
+    .ios-saja { display: none; }
+    .ios .ios-saja { display: inline; }
+
+    /* The option that was not chosen */
+    .chip { display: inline-flex; align-items: center; min-height: 32px; padding: 4px 14px; margin-bottom: 10px; border-radius: 999px; font-size: 14px; line-height: 20px; font-weight: 700; background: var(--lime); }
+    .chip.off { background: #ECECEC; color: #636363; }
+    .arsip { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 16px clamp(16px, 3vw, 40px); align-items: center; }
+    .arsip .petak { background: #F1F1F1; aspect-ratio: 16 / 9; }
+    .arsip img { width: 52%; filter: grayscale(1); opacity: .4; }
+    .arsip a { text-decoration: underline; text-underline-offset: 3px; }
+    .akhir { padding-bottom: clamp(48px, 6vw, 72px); }
 
     footer { max-width: 1200px; margin: auto; padding: 0 var(--gutter) 40px; color: var(--teks-2); }
 
@@ -154,9 +230,9 @@
       .bar-in { grid-template-columns: 1fr auto; }
       .nav { display: none; }
       .latar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .petak { aspect-ratio: 1; }
-      .kecil > div { padding: 22px 18px; }
-      .ukuran { gap: 14px; }
+      .aturan { grid-template-columns: minmax(0, 1fr); }
+      .pasang { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .dls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
     @media (max-width: 760px) {
       html { scroll-padding-top: 64px; }
@@ -169,7 +245,7 @@
       .hero p { margin-top: 10px; font-size: 15.5px; line-height: 23px; }
       .hero .shot { margin-top: 20px; }
       .sec-head { margin-bottom: 16px; }
-      .shot, .duo, .diagram, .petak, .kecil > div, .swatch, .vote-logo { border-radius: var(--r-l); }
+      .shot, .duo, .diagram, .petak, .bidang, .kertas, .kotak, .swatch, .banding, .dl-logo { border-radius: var(--r-l); }
 
       .opt { gap: 8px; }
       /* The two halves stack; the seam keeps a shallow version of the slant. */
@@ -188,29 +264,42 @@
       .poin b { font-size: 17px; line-height: 22px; }
 
       .latar { gap: 16px 8px; }
-      .kecil { grid-template-columns: minmax(0, 1fr); gap: 8px; margin-bottom: 24px; }
-      .kecil > div { padding: 18px 14px; }
-      .ukuran { margin-top: 20px; min-height: 0; gap: 9px; }
+      .susun { gap: 20px 8px; }
+      .susun figure { grid-column: span 6; }
+      .susun .lebar, .susun .penuh { grid-column: 1 / -1; }
+      .susun .bidang { height: 52vw; }
+      .kons { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+      .kertas.gelap text { font-size: 66px; }
+      .kunci { font-size: 14.5px; line-height: 21px; }
+      .huruf { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+      .huruf .kotak { min-height: 220px; }
+      .mont { grid-template-columns: minmax(0, 1fr); }
+      .porsi { height: 76px; }
+      .porsi span { padding: 12px 12px; font-size: 14px; line-height: 18px; }
+      .porsi span:last-child { padding-inline: 5px; }
+      .sub { margin: 28px 0 10px; }
+      .pasang { gap: 8px; }
+      .pasang div { padding: 14px; min-height: 124px; font-size: 14px; line-height: 19px; }
 
-      /* Each row's label takes the full width above its two values. */
-      .compare, .compare tbody, .compare thead { display: block; }
-      .compare colgroup, .compare thead td { display: none; }
-      .compare { border: 1px solid var(--garis); border-radius: 8px; overflow: hidden; }
-      .compare tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .compare thead th { padding: 10px; font-size: 15px; line-height: 19px; }
-      .compare tbody tr { border: 0; }
-      .compare tbody th { grid-column: 1 / -1; padding: 6px 10px; font-size: 13px; line-height: 18px; font-weight: 700; background: var(--abu); color: var(--teks); }
-      .compare td { padding: 9px 10px; font-size: 14.5px; line-height: 20px; }
-      .compare thead th + th, .compare td + td { border-left: 1px solid var(--garis); }
+      .aturan { gap: 8px; }
+      .kotak { padding: 18px 16px; }
+      .ukuran { padding-top: 28px; gap: 28px 40px; }
+      .jangan { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 8px; }
+      .jangan figcaption { gap: 4px; }
+      .cetak, .arsip { grid-template-columns: minmax(0, 1fr); }
+      .kode th, .kode td { padding: 10px 6px 10px 0; font-size: 13.5px; line-height: 20px; white-space: nowrap; }
+      .kode thead th { font-size: 13px; }
 
       .swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
       .swatches > :first-child { grid-column: 1 / -1; }
       .swatch { min-height: 104px; padding: 14px 16px; }
       .swatch b { font-size: 17px; line-height: 22px; }
 
-      .vote-wrap { padding-bottom: 32px; }
-      .votes { grid-template-columns: minmax(0, 1fr); gap: 24px; }
-      .vote { gap: 12px; }
+      .dls { gap: 24px 8px; }
+      .dl { gap: 10px; }
+      .dl-logo { height: 40vw; }
+      .sec-head .btn { display: flex; margin-top: 14px; }
+      .akhir { padding-bottom: 32px; }
       footer { padding-bottom: 24px; font-size: 14px; }
     }
     @media (max-width: 600px) { .bar .brand small { display: none; } }
@@ -230,20 +319,22 @@
         <b>Ifdoni Global Trade</b><small>Dari Daru, SYMP Studio</small>
       </a>
       <nav class="nav label" aria-label="Bagian halaman">
-        <a href="#panah" class="on">Panah Dagang</a>
-        <a href="#aksara">Dua Aksara</a>
-        <a href="#bedanya">Bedanya</a>
-        <a href="#warna">Warnanya</a>
+        <a href="#panah" class="on">Logonya</a>
+        <a href="#susunan">Variasi</a>
+        <a href="#grid">Grid</a>
+        <a href="#font">Font</a>
+        <a href="#warna">Warna</a>
+        <a href="#unduh">Download</a>
       </nav>
-      <a href="#pilih" class="btn state label"><span class="icon" aria-hidden="true">arrow_downward</span>Pilih Logo</a>
+      <a href="#unduh" class="btn state label"><span class="icon" aria-hidden="true">download</span>Download Logo</a>
     </div>
   </header>
 
   <main>
     <section class="hero">
-      <h1 class="display">Dua opsi logo buat Ifdoni Global Trade.</h1>
-      <p class="variant">Dua-duanya saya bikin condong ke depan, karena dagang itu soal barang yang terus bergerak. Bedanya ada di cara nyampeinnya.</p>
-      <div class="shot"><img src="../assets/ifdoni_mockup_hero.webp" alt="Dua kontainer gelap berdampingan, satu memakai logo Panah Dagang dan satu memakai logo Dua Aksara" width="2000" height="667" fetchpriority="high"></div>
+      <h1 class="display">Panah Dagang, logo Ifdoni Global Trade.</h1>
+      <p class="variant">Dari dua opsi, ini yang dipilih. Di halaman ini ada variasi susunannya, grid konstruksinya, font, warna, aturan pakai, sampai file yang siap didownload.</p>
+      <div class="shot"><img src="../assets/ifdoni_mockup_utama.webp" alt="Dua kontainer dengan logo Panah Dagang, satu warna arang dan satu warna lime" width="2000" height="667" fetchpriority="high"></div>
     </section>
 
     <article class="opt" id="panah" aria-labelledby="h-panah">
@@ -252,13 +343,12 @@
         <div><img src="../assets/ifdoni_1_terang.png" alt="Logo Panah Dagang di latar terang" width="2032" height="492" style="--w: 70%; --wm: 60%;"></div>
       </div>
       <div class="opt-text rise">
-        <h2 id="h-panah" class="headline">Panah Dagang</h2>
+        <div><span class="chip">Terpilih</span><h2 id="h-panah" class="headline">Panah Dagang</h2></div>
         <div>
-          <p class="variant">Yang ini paling gampang dikenali. Ada simbol yang bisa dipakai sendiri, lalu nama Ifdoni ditulis tegak dan tebal di sebelahnya, jadi langsung kebaca dari jauh.</p>
-          <a class="btn state label" target="_blank" rel="noopener" href="https://wa.me/6281311506025?text=Halo,%20saya%20pilih%20logo%20Panah%20Dagang%20buat%20Ifdoni%20ya.">Saya pilih ini</a>
+          <p class="variant">Logonya dua bagian. Ada simbol yang bisa dipakai sendiri, lalu nama Ifdoni ditulis tegak dan tebal di sebelahnya, jadi langsung kebaca dari jauh.</p>
         </div>
       </div>
-      <div class="shot m-big rise"><img src="../assets/ifdoni_mockup_1_kontainer.webp" alt="Logo Panah Dagang di kontainer gelap dan kontainer lime" width="1500" height="1000" loading="lazy"></div>
+      <div class="shot m-big rise"><img src="../assets/ifdoni_mockup_1_kop.webp" alt="Logo Panah Dagang di map, kop surat, dan amplop" width="1500" height="1000" loading="lazy"></div>
       <div class="shot m-small rise" style="--i: 1;"><img src="../assets/ifdoni_mockup_1_kardus.webp" alt="Logo Panah Dagang di kardus dengan lakban lime" width="1200" height="800" loading="lazy"></div>
       <div class="shot m-small rise" style="--i: 2;"><img src="../assets/ifdoni_mockup_1_kartu.webp" alt="Logo Panah Dagang di kartu nama gelap, putih, dan lime" width="1200" height="800" loading="lazy"></div>
       <div class="baca rise">
@@ -276,95 +366,194 @@
       </div>
     </article>
 
-    <article class="opt" id="aksara" aria-labelledby="h-aksara">
-      <div class="duo rise">
-        <div><img src="../assets/ifdoni_2_gelap.png" alt="Logo Dua Aksara di latar gelap" width="2195" height="1328" loading="lazy" style="--w: 58%; --wm: 56%;"></div>
-        <div><img src="../assets/ifdoni_2_terang.png" alt="Logo Dua Aksara di latar terang" width="2195" height="1328" loading="lazy" style="--w: 56%; --wm: 44%;"></div>
-      </div>
-      <div class="opt-text rise">
-        <h2 id="h-aksara" class="headline">Dua Aksara</h2>
-        <div>
-          <p class="variant">Yang ini paling punya karakter. Nama Ifdoni ditulis dua kali, Arab di atas dan Latin di bawah, dengan potongan huruf yang sekeluarga. Pas kalau mitranya banyak yang berbahasa Arab.</p>
-          <a class="btn state label" target="_blank" rel="noopener" href="https://wa.me/6281311506025?text=Halo,%20saya%20pilih%20logo%20Dua%20Aksara%20buat%20Ifdoni%20ya.">Saya pilih ini</a>
-        </div>
-      </div>
-      <div class="shot m-big rise"><img src="../assets/ifdoni_mockup_2_kontainer.webp" alt="Logo Dua Aksara di kontainer gelap dan kontainer lime" width="1500" height="1000" loading="lazy"></div>
-      <div class="shot m-small rise" style="--i: 1;"><img src="../assets/ifdoni_mockup_2_kardus.webp" alt="Logo Dua Aksara di kardus dengan lakban lime" width="1200" height="800" loading="lazy"></div>
-      <div class="shot m-small rise" style="--i: 2;"><img src="../assets/ifdoni_mockup_2_kartu.webp" alt="Logo Dua Aksara di kartu nama gelap, putih, dan lime" width="1200" height="800" loading="lazy"></div>
-      <div class="baca rise">
-        <div class="diagram">
-          <svg viewBox="0 0 2195 1084" role="img" aria-label="Tulisan Arab dan Latin Ifdoni, garis menunjukkan kemiringan huruf yang sama">
-            <defs><clipPath id="tanpa-tagline"><rect width="2195" height="1084"/></clipPath></defs>
-            <image href="../assets/ifdoni_2_mono.png" width="2195" height="1328" opacity=".2" clip-path="url(#tanpa-tagline)"/>
-            <path d="M2214-60L2054 450M2015 78L1894 457M1315 130L1144 633M962 156L838 529M439 187L341 515M1973 588L1806 1115M1528 623L1371 1120M1101 576L925 1125M279 697L134 1142" stroke="#332C2B" stroke-width="13" fill="none"/>
-          </svg>
-        </div>
-        <ul class="poin">
-          <li><b>Satu kemiringan</b><span class="variant">Huruf Arab dan Latinnya condong ke arah yang sama, sekitar 18 derajat, jadi kebaca sebagai satu nama.</span></li>
-          <li><b>Kufi yang bersudut</b><span class="variant">Huruf Arabnya dibuat kotak dan tegas, biar sebanding sama yang Latin.</span></li>
-          <li><b>Barisnya menanjak</b><span class="variant">Tulisannya naik ke kanan, sementara Global Trade di bawahnya tetap rata sebagai pijakan.</span></li>
-        </ul>
-      </div>
-    </article>
-
-    <section id="latar" aria-labelledby="h-latar">
+    <section id="susunan" aria-labelledby="h-susunan">
       <div class="sec-head rise">
-        <h2 id="h-latar" class="headline">Di latar yang beda-beda</h2>
-        <p class="variant">Paling keluar di latar gelap. Di latar putih, limenya jadi lebih tipis, jadi buat cetakan kecil lebih aman pakai versi satu warna.</p>
+        <h2 id="h-susunan" class="headline">Horizontal, vertikal, dan simbol</h2>
+        <p class="variant">Isinya sama, susunannya yang beda. Pilih yang paling pas dengan bentuk tempatnya.</p>
       </div>
-      <div class="latar">
-        <figure class="rise"><div class="petak" style="background: var(--gelap);"><img src="../assets/ifdoni_1_gelap.png" alt="Panah Dagang, latar gelap" width="2032" height="492" loading="lazy"><img src="../assets/ifdoni_2_gelap.png" alt="Dua Aksara, latar gelap" width="2195" height="1328" loading="lazy"></div><figcaption class="body-m variant">Latar gelap</figcaption></figure>
-        <figure class="rise" style="--i: 1;"><div class="petak" style="box-shadow: inset 0 0 0 1px var(--garis);"><img src="../assets/ifdoni_1_terang.png" alt="Panah Dagang, latar putih" width="2032" height="492" loading="lazy"><img src="../assets/ifdoni_2_terang.png" alt="Dua Aksara, latar putih" width="2195" height="1328" loading="lazy"></div><figcaption class="body-m variant">Latar putih</figcaption></figure>
-        <figure class="rise" style="--i: 2;"><div class="petak" style="background: var(--lime);"><img src="../assets/ifdoni_1_mono.png" alt="Panah Dagang satu warna gelap, latar lime" width="2032" height="492" loading="lazy"><img src="../assets/ifdoni_2_mono.png" alt="Dua Aksara satu warna gelap, latar lime" width="2195" height="1328" loading="lazy"></div><figcaption class="body-m variant">Latar lime, satu warna gelap</figcaption></figure>
-        <figure class="rise" style="--i: 3;"><div class="petak" style="background: #6F6764;"><img src="../assets/ifdoni_1_putih.png" alt="Panah Dagang satu warna putih, latar abu" width="2032" height="492" loading="lazy"><img src="../assets/ifdoni_2_putih.png" alt="Dua Aksara satu warna putih, latar abu" width="2195" height="1328" loading="lazy"></div><figcaption class="body-m variant">Latar abu, satu warna putih</figcaption></figure>
+      <div class="susun">
+        <figure class="lebar rise" style="--i: 0;"><div class="bidang" style="background: var(--gelap);"><img src="../assets/ifdoni-panah-dagang/panah_dagang_horizontal_latar_gelap.png" alt="Logo horizontal" width="2032" height="492" loading="lazy" style="width: 66%;"></div><figcaption class="body-m"><b>Horizontal</b><span class="variant">Versi utama. Buat website, kop surat, sisi kontainer, dan papan nama yang memanjang.</span></figcaption></figure>
+        <figure class="rise" style="--i: 1;"><div class="bidang" style="background: var(--lime);"><img src="../assets/ifdoni-panah-dagang/panah_dagang_vertikal_satu_warna_arang.png" alt="Logo vertikal satu warna arang" width="1222" height="1085" loading="lazy" style="width: 56%;"></div><figcaption class="body-m"><b>Vertikal</b><span class="variant">Buat tempat yang kotak atau tinggi, seperti kemasan, seragam, dan poster.</span></figcaption></figure>
+        <figure class="rise" style="--i: 0;"><div class="bidang putih" style="background: #FFF;"><img src="../assets/ifdoni-panah-dagang/panah_dagang_vertikal_latar_terang.png" alt="Logo vertikal di latar putih" width="1222" height="1085" loading="lazy" style="width: 56%;"></div><figcaption class="body-m"><b>Vertikal berwarna</b><span class="variant">Buat latar putih, misalnya sampul dokumen.</span></figcaption></figure>
+        <figure class="rise" style="--i: 1;"><div class="bidang" style="background: var(--gelap);"><img src="../assets/ifdoni-panah-dagang/panah_dagang_vertikal_latar_gelap.png" alt="Logo vertikal di latar gelap" width="1222" height="1085" loading="lazy" style="width: 56%;"></div><figcaption class="body-m"><b>Vertikal di latar gelap</b><span class="variant">Buat seragam gelap, spanduk berdiri, dan media sosial.</span></figcaption></figure>
+        <figure class="rise" style="--i: 2;"><div class="bidang" style="background: var(--abu);"><img src="../assets/ifdoni-panah-dagang/panah_dagang_simbol_arang.png" alt="Simbol Panah Dagang" width="723" height="481" loading="lazy" style="width: 44%;"></div><figcaption class="body-m"><b>Simbol</b><span class="variant">Buat foto profil, ikon aplikasi, dan stempel.</span></figcaption></figure>
+        <figure class="penuh rise"><div class="shot"><img src="../assets/ifdoni_mockup_1_papan.webp" alt="Papan nama di dinding, satu memanjang dengan logo horizontal dan satu kotak dengan logo vertikal" width="2000" height="857" loading="lazy"></div><figcaption class="body-m variant">Papan memanjang pakai yang horizontal, papan kotak pakai yang vertikal.</figcaption></figure>
       </div>
     </section>
 
-    <section id="bedanya" aria-labelledby="h-beda">
+    <section id="grid" aria-labelledby="h-grid">
       <div class="sec-head rise">
-        <h2 id="h-beda" class="headline">Biar gampang milihnya</h2>
-        <p class="variant">Ini ukuran aslinya di layar. Di 32 px, Panah Dagang cukup pakai simbolnya, sedangkan Dua Aksara tetap utuh.</p>
+        <h2 id="h-grid" class="headline">Grid konstruksi</h2>
+        <p class="variant">Garis putus-putusnya nunjukin apa sejajar dengan apa. Semua angkanya diukur langsung dari file logonya.</p>
       </div>
-      <div class="kecil">
-        <div class="rise"><h3 class="title">Panah Dagang</h3>
-          <div class="ukuran"><span><img src="../assets/ifdoni_1_gelap.png" alt="" width="160" height="39" loading="lazy">160 px</span><span><img src="../assets/ifdoni_1_gelap.png" alt="" width="80" height="19" loading="lazy">80 px</span><span><img src="../assets/ifdoni_1_simbol.png" alt="" width="32" height="21" loading="lazy">32 px</span></div></div>
-        <div class="rise" style="--i: 1;"><h3 class="title">Dua Aksara</h3>
-          <div class="ukuran"><span><img src="../assets/ifdoni_2_gelap.png" alt="" width="160" height="97" loading="lazy">160 px</span><span><img src="../assets/ifdoni_2_gelap.png" alt="" width="80" height="48" loading="lazy">80 px</span><span><img src="../assets/ifdoni_2_gelap.png" alt="" width="32" height="19" loading="lazy">32 px</span></div></div>
+      <div class="kons">
+        <figure class="penuh rise"><div class="kertas gelap"><svg viewBox="-120 -150 2272 820" role="img" aria-label="Logo horizontal dengan garis bantu putus-putus: tinggi huruf, garis dasar, dan lebar tiap bagian"><defs><pattern id="k1" width="40" height="40" patternUnits="userSpaceOnUse"><path class="g-kotak" d="M40 0H0V40" stroke-width="1.5"/></pattern></defs><rect x="-120" y="-150" width="2272" height="820" fill="url(#k1)"/>
+            <image href="../assets/ifdoni-panah-dagang/panah_dagang_horizontal_latar_gelap.png" width="2032" height="492"/>
+            <path class="g-putus" d="M-60 12H2070M-60 91H2070M-60 322H2070M-60 397H2070M-60 483H2070"/>
+            <path class="g-putus" d="M0 -90V560M722 -90V560M811 -90V560M2031 -90V560"/>
+            <g class="g-putus"><ellipse cx="1522.5" cy="207.5" rx="131.5" ry="119.5"/><ellipse cx="1223.5" cy="207.5" rx="131.5" ry="119.5"/><ellipse cx="1992" cy="35" rx="38" ry="35"/></g>
+            <text x="2108" y="18" font-size="40" text-anchor="middle">A</text><text x="2108" y="107" font-size="40" text-anchor="middle">B</text><text x="2108" y="338" font-size="40" text-anchor="middle">C</text><text x="2108" y="403" font-size="40" text-anchor="middle">D</text><text x="2108" y="499" font-size="40" text-anchor="middle">E</text>
+            <path class="g-ukur" d="M0 588H722M0 574V602M722 574V602"/><path class="g-ukur" d="M722 588H811M722 574V602M811 574V602"/><path class="g-ukur" d="M811 588H2031M811 574V602M2031 574V602"/><text x="361" y="648" font-size="40" text-anchor="middle">35,5%</text><text x="766" y="648" font-size="40" text-anchor="middle">4,5%</text><text x="1421" y="648" font-size="40" text-anchor="middle">60%</text>
+            <mask id="m1" maskUnits="userSpaceOnUse" x="-300" y="-300" width="3000" height="2200" style="mask-type: alpha"><image href="../assets/ifdoni-panah-dagang/panah_dagang_horizontal_satu_warna_putih.png" width="2032" height="492" y="0"/></mask>
+            <g class="g-balik" mask="url(#m1)"><path class="g-putus" d="M-60 12H2070M-60 91H2070M-60 322H2070M-60 397H2070M-60 483H2070"/><path class="g-putus" d="M0 -90V560M722 -90V560M811 -90V560M2031 -90V560"/><g class="g-putus"><ellipse cx="1522.5" cy="207.5" rx="131.5" ry="119.5"/><ellipse cx="1223.5" cy="207.5" rx="131.5" ry="119.5"/><ellipse cx="1992" cy="35" rx="38" ry="35"/></g></g>
+          </svg></div>
+          <figcaption><ul class="kunci"><li><b>A</b><span class="variant">Tepi atas simbol sejajar dengan huruf besar I</span></li><li><b>B</b><span class="variant">Tinggi huruf kecil</span></li><li><b>C</b><span class="variant">Garis dasar tulisan Ifdoni</span></li><li><b>D</b><span class="variant">Tepi atas Global Trade</span></li><li><b>E</b><span class="variant">Dasar Global Trade, hampir rata dengan kaki simbol</span></li><li><b>%</b><span class="variant">Lebar simbol, jarak, dan tulisan dari lebar logo</span></li></ul></figcaption></figure>
+        <figure class="rise"><div class="kertas"><svg viewBox="-130 -110 1000 712" role="img" aria-label="Simbol dengan garis bantu miring 18 derajat dan pembagian tinggi"><defs><pattern id="k2" width="24" height="24" patternUnits="userSpaceOnUse"><path class="g-kotak" d="M24 0H0V24" stroke-width="1.5"/></pattern></defs><rect x="-130" y="-110" width="1000" height="712" fill="url(#k2)"/>
+            <image href="../assets/ifdoni-panah-dagang/panah_dagang_simbol_arang.png" width="723" height="481" y="11" opacity=".9"/>
+            <path class="g-putus" d="M187 -80L-24 570M325 -80L114 570M373 -80L162 570M753 -80L542 570"/>
+            <path class="g-putus" d="M-60 13H800M-60 140H800M-60 187H800M-60 491H800"/>
+            <path class="g-isi" d="M116 140H526L530 106L631 186L515 255L517 213H338L250 187H99Z"/>
+            <path class="g-putus" d="M530 106L631 186L515 255Z"/>
+            <path class="g-ukur" d="M2 491V150M2 251A240 240 0 0 1 77 263"/><text x="-14" y="240" font-size="30" text-anchor="end">18°</text>
+            <path class="g-ukur" d="M800 13V140M788 13H812M788 140H812"/><path class="g-ukur" d="M800 140V187M788 140H812M788 187H812"/><path class="g-ukur" d="M800 187V491M788 187H812M788 491H812"/><text x="816" y="87" font-size="30" text-anchor="start">27</text><text x="816" y="174" font-size="30" text-anchor="start">10</text><text x="816" y="350" font-size="30" text-anchor="start">63</text>
+            <mask id="m2" maskUnits="userSpaceOnUse" x="-300" y="-300" width="3000" height="2200" style="mask-type: alpha"><image href="../assets/ifdoni-panah-dagang/panah_dagang_simbol_arang.png" width="723" height="481" y="11"/></mask>
+            <g class="g-balik" mask="url(#m2)"><path class="g-putus" d="M187 -80L-24 570M325 -80L114 570M373 -80L162 570M753 -80L542 570"/><path class="g-putus" d="M-60 13H800M-60 140H800M-60 187H800M-60 491H800"/><path class="g-putus" d="M530 106L631 186L515 255Z"/></g>
+          </svg></div>
+          <figcaption><ul class="kunci"><li><b>18°</b><span class="variant">Semua sisi tegak simbol miring di sudut yang hampir sama</span></li><li><b>27</b><span class="variant">Bagian atas, dalam persen dari tinggi simbol</span></li><li><b>10</b><span class="variant">Celah yang jadi batang panah</span></li><li><b>63</b><span class="variant">Bagian bawah</span></li></ul></figcaption></figure>
+        <figure class="rise" style="--i: 1;"><div class="kertas"><svg viewBox="-190 -170 1640 1425" role="img" aria-label="Logo vertikal dengan sumbu tengah dan jarak antara simbol dan tulisan"><defs><pattern id="k3" width="40" height="40" patternUnits="userSpaceOnUse"><path class="g-kotak" d="M40 0H0V40" stroke-width="1.5"/></pattern></defs><rect x="-190" y="-170" width="1640" height="1425" fill="url(#k3)"/>
+            <rect class="g-isi" x="250" y="481" width="722" height="120"/>
+            <image href="../assets/ifdoni-panah-dagang/panah_dagang_vertikal_satu_warna_arang.png" width="1222" height="1085" opacity=".9"/>
+            <path class="g-putus" d="M611 -120V1160M0 540V1160M1222 540V1160M250 -120V601M972 -120V601M-80 0H1290M-80 481H1290M-80 601H1290M-80 1085H1290"/>
+            <path class="g-ukur" d="M1290 0V481M1272 0H1308M1272 481H1308"/><path class="g-ukur" d="M1290 481V601M1272 481H1308M1272 601H1308"/><path class="g-ukur" d="M1290 601V1085M1272 601H1308M1272 1085H1308"/><text x="1318" y="258" font-size="52" text-anchor="start">2X</text><text x="1318" y="560" font-size="52" text-anchor="start">½X</text><text x="1318" y="860" font-size="52" text-anchor="start">2X</text>
+            <mask id="m3" maskUnits="userSpaceOnUse" x="-300" y="-300" width="3000" height="2200" style="mask-type: alpha"><image href="../assets/ifdoni-panah-dagang/panah_dagang_vertikal_satu_warna_arang.png" width="1222" height="1085" y="0"/></mask>
+            <g class="g-balik" mask="url(#m3)"><path class="g-putus" d="M611 -120V1160M0 540V1160M1222 540V1160M250 -120V601M972 -120V601M-80 0H1290M-80 481H1290M-80 601H1290M-80 1085H1290"/></g>
+          </svg></div>
+          <figcaption><ul class="kunci"><li><b>X</b><span class="variant">Setengah tinggi simbol, sama dengan X di jarak kosong</span></li><li><b>½X</b><span class="variant">Jarak simbol ke tulisan, simbolnya tepat di sumbu tengah</span></li></ul></figcaption></figure>
       </div>
-      <table class="compare rise">
-        <colgroup><col><col><col></colgroup>
-        <thead><tr><td></td><th scope="col">Panah Dagang</th><th scope="col">Dua Aksara</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Kesan</th><td>Modern dan lugas</td><td>Berani dan berkarakter</td></tr>
-          <tr><th scope="row">Yang paling kelihatan</th><td>Simbol panahnya</td><td>Tulisan Arab dan Latin</td></tr>
-          <tr><th scope="row">Bentuk</th><td>Mendatar</td><td>Agak kotak</td></tr>
-          <tr><th scope="row">Kalau dibuat kecil</th><td>Tinggal pakai simbolnya</td><td>Global Trade mulai hilang</td></tr>
-          <tr><th scope="row">Di latar putih</th><td>Namanya tetap gelap dan jelas</td><td>Tulisan Latinnya lime, jadi lebih tipis</td></tr>
-          <tr><th scope="row">Paling cocok buat</th><td>Website, kop surat, foto profil</td><td>Kontainer, kemasan, spanduk</td></tr>
-        </tbody>
-      </table>
+    </section>
+
+    <section id="aturan" aria-labelledby="h-aturan">
+      <div class="sec-head rise">
+        <h2 id="h-aturan" class="headline">Jarak dan ukuran terkecil</h2>
+        <p class="variant">Dua aturan ini yang paling sering bikin logo kelihatan rapi atau berantakan.</p>
+      </div>
+      <div class="aturan">
+        <div class="kotak rise">
+          <h3 class="title">Ruang kosong di sekelilingnya</h3>
+          <p class="variant">X itu setengah tinggi simbolnya. Sisakan minimal segitu di semua sisi, juga buat versi vertikal dan simbolnya.</p>
+          <svg viewBox="-300 -300 2632 1092" role="img" aria-label="Logo Panah Dagang dengan ruang kosong selebar X di keempat sisinya">
+            <rect x="-240" y="-240" width="2512" height="972" fill="#FFF"/>
+            <path d="M-240 0H2272M-240 492H2272M0 -240V732M2032 -240V732" stroke="#332C2B" stroke-opacity=".35" stroke-width="4" stroke-dasharray="18 14"/>
+            <rect x="-240" y="-240" width="2512" height="972" fill="none" stroke="#332C2B" stroke-width="5"/>
+            <image href="../assets/ifdoni-panah-dagang/panah_dagang_horizontal_latar_terang.png" width="2032" height="492"/>
+            <g fill="#BBFB07" fill-opacity=".45"><rect x="-240" y="126" width="240" height="240"/><rect x="2032" y="126" width="240" height="240"/><rect x="896" y="-240" width="240" height="240"/><rect x="896" y="492" width="240" height="240"/></g>
+            <g fill="#332C2B" font-family="Satoshi, sans-serif" font-weight="700" font-size="104" text-anchor="middle"><text x="-120" y="282">X</text><text x="2152" y="282">X</text><text x="1016" y="-84">X</text><text x="1016" y="648">X</text></g>
+          </svg>
+        </div>
+        <div class="kotak kecil rise" style="--i: 1;">
+          <h3 class="title">Batas paling kecil</h3>
+          <p class="variant">Kalau tempatnya lebih sempit dari logo lengkap, pakai simbolnya aja. Angkanya lebar logo, dan contoh di bawah ini ukuran aslinya di layar.</p>
+          <div class="ukuran">
+            <div><img src="../assets/ifdoni-panah-dagang/panah_dagang_horizontal_latar_gelap.png" alt="" width="140" height="34" loading="lazy"><span><b>Horizontal</b>140 px di layar<br>30 mm di cetakan</span></div>
+            <div><img src="../assets/ifdoni-panah-dagang/panah_dagang_vertikal_latar_gelap.png" alt="" width="84" height="75" loading="lazy"><span><b>Vertikal</b>84 px di layar<br>18 mm di cetakan</span></div>
+            <div><img src="../assets/ifdoni-panah-dagang/panah_dagang_simbol_lime.png" alt="" width="24" height="16" loading="lazy"><span><b>Simbol</b>24 px di layar<br>8 mm di cetakan</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="latar" aria-labelledby="h-latar">
+      <div class="sec-head rise">
+        <h2 id="h-latar" class="headline">Versi mana buat latar apa</h2>
+        <p class="variant">Paling keluar di latar gelap. Di latar putih limenya jadi tipis, jadi buat cetakan kecil lebih aman pakai versi satu warna.</p>
+      </div>
+      <div class="latar">
+        <figure class="rise" style="--i: 0;"><div class="petak" style="background: var(--gelap);"><img src="../assets/ifdoni-panah-dagang/panah_dagang_horizontal_latar_gelap.png" alt="Logo berwarna di latar gelap" width="2032" height="492" loading="lazy"></div><figcaption class="body-m"><b>Latar gelap</b><span class="variant">Versi utama, simbol lime dan tulisan putih</span></figcaption></figure>
+        <figure class="rise" style="--i: 1;"><div class="petak putih" style="background: #FFF;"><img src="../assets/ifdoni-panah-dagang/panah_dagang_horizontal_latar_terang.png" alt="Logo berwarna di latar putih" width="2032" height="492" loading="lazy"></div><figcaption class="body-m"><b>Latar putih</b><span class="variant">Simbol lime dan tulisan arang</span></figcaption></figure>
+        <figure class="rise" style="--i: 2;"><div class="petak" style="background: var(--lime);"><img src="../assets/ifdoni-panah-dagang/panah_dagang_horizontal_satu_warna_arang.png" alt="Logo satu warna arang di latar lime" width="2032" height="492" loading="lazy"></div><figcaption class="body-m"><b>Latar lime</b><span class="variant">Satu warna arang</span></figcaption></figure>
+        <figure class="rise" style="--i: 3;"><div class="petak" style="background: #6F6764;"><img src="../assets/ifdoni-panah-dagang/panah_dagang_horizontal_satu_warna_putih.png" alt="Logo satu warna putih di latar abu" width="2032" height="492" loading="lazy"></div><figcaption class="body-m"><b>Foto atau warna lain</b><span class="variant">Satu warna putih, asal latarnya cukup gelap</span></figcaption></figure>
+      </div>
+    </section>
+
+    <section id="jangan" aria-labelledby="h-jangan">
+      <div class="sec-head rise">
+        <h2 id="h-jangan" class="headline">Yang jangan dilakukan</h2>
+        <p class="variant">Ini boleh diteruskan ke percetakan atau siapa pun yang nanti pegang logonya.</p>
+      </div>
+      <div class="jangan">
+        <figure class="rise" style="--i: 0;"><div class="petak"><img src="../assets/ifdoni-panah-dagang/panah_dagang_horizontal_latar_terang.png" alt="" width="2032" height="492" loading="lazy" style="transform: scale(.8, 2);"></div><figcaption class="body-m"><span class="icon" aria-hidden="true">close</span><span><b>Ditarik</b><span class="variant">Ubah ukuran selalu dari sudutnya, biar proporsinya tetap</span></span></figcaption></figure>
+        <figure class="rise" style="--i: 1;"><div class="petak"><img src="../assets/ifdoni-panah-dagang/panah_dagang_horizontal_latar_terang.png" alt="" width="2032" height="492" loading="lazy" style="filter: hue-rotate(110deg);"></div><figcaption class="body-m"><span class="icon" aria-hidden="true">close</span><span><b>Diganti warnanya</b><span class="variant">Cukup lime, arang, dan putih</span></span></figcaption></figure>
+        <figure class="rise" style="--i: 2;"><div class="petak"><img src="../assets/ifdoni-panah-dagang/panah_dagang_horizontal_latar_terang.png" alt="" width="2032" height="492" loading="lazy" style="transform: rotate(-14deg);"></div><figcaption class="body-m"><span class="icon" aria-hidden="true">close</span><span><b>Diputar</b><span class="variant">Miringnya sudah ada di simbolnya</span></span></figcaption></figure>
+        <figure class="rise" style="--i: 0;"><div class="petak"><img src="../assets/ifdoni-panah-dagang/panah_dagang_horizontal_latar_terang.png" alt="" width="2032" height="492" loading="lazy" style="filter: drop-shadow(0 10px 7px rgba(0,0,0,.55));"></div><figcaption class="body-m"><span class="icon" aria-hidden="true">close</span><span><b>Dikasih bayangan</b><span class="variant">Efek apa pun bikin panahnya kabur</span></span></figcaption></figure>
+        <figure class="rise" style="--i: 1;"><div class="petak" style="background: #4A403E;"><img src="../assets/ifdoni-panah-dagang/panah_dagang_horizontal_latar_terang.png" alt="" width="2032" height="492" loading="lazy" style=""></div><figcaption class="body-m"><span class="icon" aria-hidden="true">close</span><span><b>Salah pilih versi</b><span class="variant">Tulisan arang hilang di latar gelap</span></span></figcaption></figure>
+        <figure class="rise" style="--i: 2;"><div class="petak" style="background: #DAD5D0;"><img src="../assets/ifdoni-panah-dagang/panah_dagang_horizontal_satu_warna_putih.png" alt="" width="2032" height="492" loading="lazy" style="filter: brightness(0) invert(1);"></div><figcaption class="body-m"><span class="icon" aria-hidden="true">close</span><span><b>Kurang kontras</b><span class="variant">Versi putih butuh latar yang gelap</span></span></figcaption></figure>
+      </div>
+    </section>
+
+    <section id="font" aria-labelledby="h-font">
+      <div class="sec-head rise">
+        <h2 id="h-font" class="headline">Fontnya</h2>
+        <p class="variant">Dua huruf ada di dalam logo, satu lagi buat teks sehari-hari. Tulisan di logo jangan diketik ulang, selalu pakai file logonya.</p>
+      </div>
+      <div class="huruf">
+        <div class="kotak rise"><h3 class="title">Ifdoni</h3><p class="variant">Huruf geometris tebal, khusus buat logo. Lengkung huruf d dan o ukurannya hampir sama.</p><img src="../assets/ifdoni_huruf_ifdoni.png" alt="Tulisan Ifdoni dari logo" width="1222" height="328" loading="lazy" style="width: 78%;"></div>
+        <div class="kotak rise" style="--i: 1;"><h3 class="title">Global Trade</h3><p class="variant">Square721 BT yang ditebalkan. Semuanya huruf besar dan jarak antarhurufnya direnggangkan.</p><img src="../assets/ifdoni_huruf_tagline.png" alt="Tulisan Global Trade dari logo" width="1222" height="92" loading="lazy" style="width: 90%;"></div>
+        <div class="kotak mont rise">
+          <div><p class="aa" aria-hidden="true">Aa</p></div>
+          <div><h3 class="title">Montserrat buat teks pendamping</h3><p style="margin: 4px 0 20px;">Bentuknya mirip tulisan Ifdoni, gratis di Google Fonts dan ada di Canva. Bold buat judul, Regular buat isi.</p><p class="abjad" aria-hidden="true">ABCDEFGHIJKLMNOPQRSTUVWXYZ</p><p class="abjad" aria-hidden="true">abcdefghijklmnopqrstuvwxyz 0123456789</p></div>
+        </div>
+      </div>
     </section>
 
     <section id="warna" aria-labelledby="h-warna">
       <div class="sec-head rise">
         <h2 id="h-warna" class="headline">Warnanya</h2>
-        <p class="variant">Lime buat yang harus kelihatan duluan, gelap buat latar dan tulisan, putih buat tulisan di latar gelap. Kalau butuh kodenya, tinggal ketuk warnanya.</p>
+        <p class="variant">Lime buat yang harus kelihatan duluan, gelap buat latar dan tulisan, putih buat tulisan di latar gelap. Ketuk warnanya buat salin kode HEX.</p>
       </div>
       <div class="swatches">
         <button type="button" class="swatch state rise" style="background: var(--lime);" data-hex="#BBFB07"><span><b>Lime Ifdoni</b><span class="hex">#BBFB07</span></span><span class="icon" aria-hidden="true">content_copy</span></button>
         <button type="button" class="swatch state rise" style="--i: 1; background: var(--gelap); color: #FFF;" data-hex="#332C2B"><span><b>Arang</b><span class="hex">#332C2B</span></span><span class="icon" aria-hidden="true">content_copy</span></button>
         <button type="button" class="swatch state rise" style="--i: 2; box-shadow: inset 0 0 0 1px var(--garis);" data-hex="#FFFFFF"><span><b>Putih</b><span class="hex">#FFFFFF</span></span><span class="icon" aria-hidden="true">content_copy</span></button>
       </div>
+      <table class="kode rise">
+        <thead><tr><td></td><th scope="col">HEX</th><th scope="col">RGB</th><th scope="col">CMYK</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Lime</th><td>#BBFB07</td><td>187, 251, 7</td><td>30, 0, 100, 0</td></tr>
+          <tr><th scope="row">Arang</th><td>#332C2B</td><td>51, 44, 43</td><td>13, 17, 14, 88</td></tr>
+          <tr><th scope="row">Putih</th><td>#FFFFFF</td><td>255, 255, 255</td><td>0, 0, 0, 0</td></tr>
+        </tbody>
+      </table>
+      <h3 class="title sub rise">Porsi pemakaian</h3>
+      <div class="porsi rise"><span style="background: var(--gelap); color: #FFF;">Arang<br>60%</span><span style="background: #FFF; box-shadow: inset 0 1px 0 var(--garis), inset 0 -1px 0 var(--garis);">Putih<br>30%</span><span style="background: var(--lime);">Lime<br>10%</span></div>
+      <h3 class="title sub rise">Pasangan warna dan kontrasnya</h3>
+      <div class="pasang">
+        <div class="rise" style="background: var(--gelap); color: #FFF;"><b>13,7 : 1</b><span>Putih di arang, aman buat semua teks</span></div>
+        <div class="rise" style="--i: 1; background: var(--gelap); color: var(--lime);"><b>11 : 1</b><span>Lime di arang, aman buat semua teks</span></div>
+        <div class="rise" style="--i: 2; background: var(--lime);"><b>11 : 1</b><span>Arang di lime, aman buat semua teks</span></div>
+        <div class="rise" style="--i: 3; box-shadow: inset 0 0 0 1px var(--garis);"><b style="color: var(--lime);">1,2 : 1</b><span>Lime di putih, jangan buat teks</span></div>
+      </div>
+      <div class="cetak rise">
+        <div class="banding"><span style="background: var(--lime);">Di layar</span><span style="background: rgb(189, 209, 51);">Perkiraan di cetak CMYK</span></div>
+        <div><h3 class="title">Limenya lebih kusam kalau dicetak biasa</h3><p class="variant" style="margin-top: 6px;">Angka CMYK di atas baru acuan awal, karena lime seterang ini nggak bisa dicapai tinta CMYK. Buat kontainer, stiker, dan kartu nama, minta percetakan cocokin ke tinta khusus (Pantone), dan selalu cek contoh cetaknya dulu sebelum produksi banyak.</p></div>
+      </div>
     </section>
 
-    <section id="pilih" class="vote-wrap" aria-labelledby="h-pilih">
+    <section id="unduh" aria-labelledby="h-unduh">
       <div class="sec-head rise">
-        <h2 id="h-pilih" class="headline">Jadi yang mana?</h2>
-        <p class="variant">Pilih satu, pesannya langsung masuk ke WhatsApp saya. Kalau ada yang mau diubah, tulis sekalian di situ.</p>
+        <h2 id="h-unduh" class="headline">Download logonya</h2>
+        <p class="variant">Semuanya PNG. Logo dan simbol latarnya transparan, sedangkan foto profil sudah kotak dan tinggal diupload.<span class="ios-saja"> Di iPhone, ketuk tombolnya lalu pilih Simpan Gambar, nanti logonya masuk ke Foto.</span></p>
+        <a class="btn state label" href="../assets/ifdoni-panah-dagang/ifdoni-panah-dagang-semua.zip" download><span class="icon" aria-hidden="true">download</span>Download semua (ZIP)</a>
       </div>
-      <div class="votes">
-        <div class="vote rise"><div class="vote-logo"><img src="../assets/ifdoni_1_gelap.png" alt="" width="2032" height="492" loading="lazy" style="width: 66%;"></div><div class="vote-row"><b class="title">Panah Dagang</b><a class="btn state label" target="_blank" rel="noopener" aria-label="Saya pilih Panah Dagang" href="https://wa.me/6281311506025?text=Halo,%20saya%20pilih%20logo%20Panah%20Dagang%20buat%20Ifdoni%20ya.">Saya pilih ini</a></div></div>
-        <div class="vote rise" style="--i: 1;"><div class="vote-logo"><img src="../assets/ifdoni_2_gelap.png" alt="" width="2195" height="1328" loading="lazy" style="width: 48%;"></div><div class="vote-row"><b class="title">Dua Aksara</b><a class="btn state label" target="_blank" rel="noopener" aria-label="Saya pilih Dua Aksara" href="https://wa.me/6281311506025?text=Halo,%20saya%20pilih%20logo%20Dua%20Aksara%20buat%20Ifdoni%20ya.">Saya pilih ini</a></div></div>
+      <div class="dls">
+        <div class="dl lebar rise" style="--i: 0;"><div class="dl-logo "><img src="../assets/ifdoni-panah-dagang/panah_dagang_horizontal_latar_gelap.png" alt="" width="2032" height="492" loading="lazy" style="width: 72%;"></div><div class="dl-row"><div><b>Horizontal, latar gelap</b><span class="variant">2032 × 492 px</span></div><a class="unduh state" href="../assets/ifdoni-panah-dagang/panah_dagang_horizontal_latar_gelap.png" download aria-label="Download Horizontal, latar gelap"><span class="icon" aria-hidden="true">download</span></a></div></div>
+        <div class="dl lebar rise" style="--i: 1;"><div class="dl-logo putih"><img src="../assets/ifdoni-panah-dagang/panah_dagang_horizontal_latar_terang.png" alt="" width="2032" height="492" loading="lazy" style="width: 72%;"></div><div class="dl-row"><div><b>Horizontal, latar putih</b><span class="variant">2032 × 492 px</span></div><a class="unduh state" href="../assets/ifdoni-panah-dagang/panah_dagang_horizontal_latar_terang.png" download aria-label="Download Horizontal, latar putih"><span class="icon" aria-hidden="true">download</span></a></div></div>
+        <div class="dl lebar rise" style="--i: 0;"><div class="dl-logo lime"><img src="../assets/ifdoni-panah-dagang/panah_dagang_horizontal_satu_warna_arang.png" alt="" width="2032" height="492" loading="lazy" style="width: 72%;"></div><div class="dl-row"><div><b>Horizontal, arang</b><span class="variant">2032 × 492 px</span></div><a class="unduh state" href="../assets/ifdoni-panah-dagang/panah_dagang_horizontal_satu_warna_arang.png" download aria-label="Download Horizontal, arang"><span class="icon" aria-hidden="true">download</span></a></div></div>
+        <div class="dl lebar rise" style="--i: 1;"><div class="dl-logo abu"><img src="../assets/ifdoni-panah-dagang/panah_dagang_horizontal_satu_warna_putih.png" alt="" width="2032" height="492" loading="lazy" style="width: 72%;"></div><div class="dl-row"><div><b>Horizontal, putih</b><span class="variant">2032 × 492 px</span></div><a class="unduh state" href="../assets/ifdoni-panah-dagang/panah_dagang_horizontal_satu_warna_putih.png" download aria-label="Download Horizontal, putih"><span class="icon" aria-hidden="true">download</span></a></div></div>
+        <div class="dl rise" style="--i: 0;"><div class="dl-logo "><img src="../assets/ifdoni-panah-dagang/panah_dagang_vertikal_latar_gelap.png" alt="" width="1222" height="1085" loading="lazy" style="width: 60%;"></div><div class="dl-row"><div><b>Vertikal, latar gelap</b><span class="variant">1222 × 1085 px</span></div><a class="unduh state" href="../assets/ifdoni-panah-dagang/panah_dagang_vertikal_latar_gelap.png" download aria-label="Download Vertikal, latar gelap"><span class="icon" aria-hidden="true">download</span></a></div></div>
+        <div class="dl rise" style="--i: 1;"><div class="dl-logo putih"><img src="../assets/ifdoni-panah-dagang/panah_dagang_vertikal_latar_terang.png" alt="" width="1222" height="1085" loading="lazy" style="width: 60%;"></div><div class="dl-row"><div><b>Vertikal, latar putih</b><span class="variant">1222 × 1085 px</span></div><a class="unduh state" href="../assets/ifdoni-panah-dagang/panah_dagang_vertikal_latar_terang.png" download aria-label="Download Vertikal, latar putih"><span class="icon" aria-hidden="true">download</span></a></div></div>
+        <div class="dl rise" style="--i: 2;"><div class="dl-logo lime"><img src="../assets/ifdoni-panah-dagang/panah_dagang_vertikal_satu_warna_arang.png" alt="" width="1222" height="1085" loading="lazy" style="width: 60%;"></div><div class="dl-row"><div><b>Vertikal, arang</b><span class="variant">1222 × 1085 px</span></div><a class="unduh state" href="../assets/ifdoni-panah-dagang/panah_dagang_vertikal_satu_warna_arang.png" download aria-label="Download Vertikal, arang"><span class="icon" aria-hidden="true">download</span></a></div></div>
+        <div class="dl rise" style="--i: 3;"><div class="dl-logo abu"><img src="../assets/ifdoni-panah-dagang/panah_dagang_vertikal_satu_warna_putih.png" alt="" width="1222" height="1085" loading="lazy" style="width: 60%;"></div><div class="dl-row"><div><b>Vertikal, putih</b><span class="variant">1222 × 1085 px</span></div><a class="unduh state" href="../assets/ifdoni-panah-dagang/panah_dagang_vertikal_satu_warna_putih.png" download aria-label="Download Vertikal, putih"><span class="icon" aria-hidden="true">download</span></a></div></div>
+        <div class="dl rise" style="--i: 0;"><div class="dl-logo "><img src="../assets/ifdoni-panah-dagang/panah_dagang_simbol_lime.png" alt="" width="723" height="481" loading="lazy" style="width: 52%;"></div><div class="dl-row"><div><b>Simbol lime</b><span class="variant">723 × 481 px</span></div><a class="unduh state" href="../assets/ifdoni-panah-dagang/panah_dagang_simbol_lime.png" download aria-label="Download Simbol lime"><span class="icon" aria-hidden="true">download</span></a></div></div>
+        <div class="dl rise" style="--i: 1;"><div class="dl-logo lime"><img src="../assets/ifdoni-panah-dagang/panah_dagang_simbol_arang.png" alt="" width="723" height="481" loading="lazy" style="width: 52%;"></div><div class="dl-row"><div><b>Simbol arang</b><span class="variant">723 × 481 px</span></div><a class="unduh state" href="../assets/ifdoni-panah-dagang/panah_dagang_simbol_arang.png" download aria-label="Download Simbol arang"><span class="icon" aria-hidden="true">download</span></a></div></div>
+        <div class="dl rise" style="--i: 2;"><div class="dl-logo abu"><img src="../assets/ifdoni-panah-dagang/panah_dagang_simbol_putih.png" alt="" width="723" height="481" loading="lazy" style="width: 52%;"></div><div class="dl-row"><div><b>Simbol putih</b><span class="variant">723 × 481 px</span></div><a class="unduh state" href="../assets/ifdoni-panah-dagang/panah_dagang_simbol_putih.png" download aria-label="Download Simbol putih"><span class="icon" aria-hidden="true">download</span></a></div></div>
+        <div class="dl rise" style="--i: 3;"><div class="dl-logo "><img src="../assets/ifdoni-panah-dagang/panah_dagang_foto_profil_arang.png" alt="" width="1080" height="1080" loading="lazy" style="width: 100%; height: 100%; min-height: 0; object-fit: contain;"></div><div class="dl-row"><div><b>Foto profil arang</b><span class="variant">1080 × 1080 px</span></div><a class="unduh state" href="../assets/ifdoni-panah-dagang/panah_dagang_foto_profil_arang.png" download aria-label="Download Foto profil arang"><span class="icon" aria-hidden="true">download</span></a></div></div>
+      </div>
+    </section>
+
+    <section id="arsip" class="akhir" aria-labelledby="h-arsip">
+      <div class="arsip rise">
+        <div class="petak"><img src="../assets/ifdoni_2_mono.png" alt="Logo Dua Aksara" width="2195" height="1328" loading="lazy"></div>
+        <div><span class="chip off">Tidak dipilih</span><h2 id="h-arsip" class="title">Dua Aksara</h2><p class="variant" style="margin-top: 6px;">Opsi satunya, saya simpan di sini sebagai arsip. Kalau ada yang mau diubah dari Panah Dagang, kabari saya lewat <a target="_blank" rel="noopener" href="https://wa.me/6281311506025?text=Halo,%20soal%20logo%20Panah%20Dagang%20Ifdoni%20ya.">WhatsApp</a>.</p></div>
       </div>
     </section>
   </main>
@@ -387,6 +576,30 @@
       try { await navigator.clipboard.writeText(b.dataset.hex); say(`${b.dataset.hex} disalin`); }
       catch (e) { say(`Kode warna: ${b.dataset.hex}`); }
     }));
+
+    // Downloads. The plain link already saves the file on desktop and Android.
+    // On iPhone and iPad it would land in Files, so PNGs go through the share sheet, which offers Save Image.
+    const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    const canShare = ios && !!navigator.canShare && navigator.canShare({ files: [new File([''], 'a.png', { type: 'image/png' })] });
+    document.documentElement.classList.toggle('ios', canShare);
+    const files = new Map();
+    const grab = (a) => {
+      if (!files.has(a.href)) files.set(a.href, fetch(a.href).then((r) => { if (!r.ok) throw new Error(r.status); return r.blob(); })
+        .then((b) => new File([b], a.href.split('/').pop(), { type: 'image/png' })).catch((e) => { files.delete(a.href); throw e; }));
+      return files.get(a.href);
+    };
+    const plain = (a) => { const l = document.createElement('a'); l.href = a.href; l.download = ''; document.body.append(l); l.click(); l.remove(); };
+    document.querySelectorAll('a[download]').forEach((a) => {
+      if (canShare && a.href.endsWith('.png')) {
+        // Start fetching on touch, so the file is ready while the tap still counts as a user gesture.
+        a.addEventListener('pointerdown', () => grab(a).catch(() => {}));
+        a.addEventListener('click', async (e) => {
+          e.preventDefault();
+          try { await navigator.share({ files: [await grab(a)] }); }
+          catch (err) { if (err.name !== 'AbortError') plain(a); }
+        });
+      } else a.addEventListener('click', () => say('Logonya lagi disimpan, cek folder Download'));
+    });
 
     // Bar edge on scroll, active section in the nav, entrance
     const bar = $('bar');
